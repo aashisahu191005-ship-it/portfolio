@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Aashi Sahu</title>
+
+    <link rel="stylesheet" href="contact.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- Background Glow -->
+    <div class="bg-glow glow-left"></div>
+    <div class="bg-glow glow-right"></div>
+
+
+    <!-- =========================================
+         FLOATING NAVIGATION
+    ========================================== -->
+
+    <nav class="top-nav">
+
+        <a href="index.html" class="nav-link">
+            Home
+        </a>
+
+        <a href="certificates.html" class="nav-link">
+            Certificates
+        </a>
+
+        <a href="experience.html" class="nav-link">
+            Experience
+        </a>
+
+        <a href="projects.html" class="nav-link">
+            Projects
+        </a>
+
+        <a href="contact.html" class="nav-link active">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main>
+
+        <section class="contact-section">
+
+            <!-- PAGE HEADER -->
+
+            <div class="contact-header">
+
+                <span class="section-eyebrow">
+                    GET IN TOUCH
+                </span>
+
+                <h1>
+                    Let's
+                    <span>Connect</span>
+                </h1>
+
+                <p>
+                    Have an opportunity, question, or collaboration
+                    in mind? I'd love to hear from you.
+                </p>
+
+            </div>
+
+
+            <!-- =====================================
+                 CONTACT AREA
+            ====================================== -->
+
+            <div class="contact-grid">
+
+
+                <!-- =================================
+                     LEFT — CONTACT INFORMATION
+                ================================== -->
+
+                <div class="contact-info">
+
+                    <div class="info-heading">
+
+                        <span class="mini-label">
+                            CONTACT
+                        </span>
+
+                        <h2>
+                            Let's start a conversation.
+                        </h2>
+
+                        <p>
+                            Whether you are a recruiter, hiring team,
+                            developer, or someone interested in technology,
+                            feel free to reach out.
+                        </p>
+
+                    </div>
+
+
+                    <!-- =================================
+                         EMAIL — FULL CARD CLICKABLE
+                    ================================== -->
+
+                    <a
+                        href="mailto:Aashisahu191005@gmail.com"
+                        class="contact-card"
+                        aria-label="Send an email to Aashi Sahu"
+                    >
+
+                        <div class="contact-icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+
+                        <div class="contact-card-content">
+
+                            <span>
+                                Email
+                            </span>
+
+                            <strong>
+                                Aashisahu191005@gmail.com
+                            </strong>
+
+                        </div>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
+
+                    </a>
+
+
+                    <!-- =================================
+                         LINKEDIN — FULL CARD CLICKABLE
+                    ================================== -->
+
+                    <a
+                        href="https://www.linkedin.com/in/aashi-sahu-826467412"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card"
+                        aria-label="Open Aashi Sahu LinkedIn profile"
+                    >
+
+                        <div class="contact-icon linkedin-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                        <div class="contact-card-content">
+
+                            <span>
+                                LinkedIn
+                            </span>
+
+                            <strong>
+                                LinkedIn Profile
+                            </strong>
+
+                        </div>
+
+                        <span class="availability-note">
+                            Profile available
+                        </span>
+
+                    </a>
+
+
+                    <!-- =================================
+                         GITHUB — FULL CARD CLICKABLE
+                    ================================== -->
+
+                    <a
+                        href="https://github.com/aashisahu191005-ship-it"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card"
+                        aria-label="Open Aashi Sahu GitHub profile"
+                    >
+
+                        <div class="contact-icon github-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+
+                        <div class="contact-card-content">
+
+                            <span>
+                                GitHub
+                            </span>
+
+                            <strong>
+                                GitHub Profile
+                            </strong>
+
+                        </div>
+
+                        <span class="availability-note">
+                            Profile available
+                        </span>
+
+                    </a>
+
+
+                    <div class="contact-note">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        <span>
+                            Email is the verified contact method
+                            provided in my latest resume.
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     RIGHT — CONTACT FORM
+                ================================== -->
+
+                <div class="contact-form-wrapper">
+
+                    <div class="form-header">
+
+                        <span class="mini-label">
+                            SEND A MESSAGE
+                        </span>
+
+                        <h2>
+                            Tell me what's on your mind.
+                        </h2>
+
+                    </div>
+
+
+                    <form
+                        id="contactForm"
+                        novalidate
+                    >
+
+                        <!-- NAME -->
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your name"
+                                autocomplete="name"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="nameError"
+                            ></small>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="your.email@example.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="emailError"
+                            ></small>
+
+                        </div>
+
+
+                        <!-- MESSAGE -->
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Your Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+
+                            <small
+                                class="field-error"
+                                id="messageError"
+                            ></small>
+
+                        </div>
+
+
+                        <!-- FORM STATUS -->
+
+                        <div
+                            class="form-status"
+                            id="formStatus"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="send-button"
+                        >
+
+                            <span>
+                                Send Message
+                            </span>
+
+                            <i class="fa-solid fa-arrow-up-right"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 RESUME BUTTONS
+            ====================================== -->
+
+            <div class="resume-actions">
+
+                <a
+                    href="Aashi_Sahu_Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="primary-button"
+                >
+                    View Resume
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a
+                    href="Aashi_Sahu_Resume.pdf"
+                    download
+                    class="secondary-button"
+                >
+                    Download Resume
+                    <i class="fa-solid fa-download"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-name">
+            Aashi Sahu
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="mailto:Aashisahu191005@gmail.com">
+                Email
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/aashi-sahu-826467412"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                LinkedIn
+            </a>
+
+            <a
+                href="https://github.com/aashisahu191005-ship-it"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                GitHub
+            </a>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 Aashi Sahu. Built for precision and performance.
+        </div>
+
+    </footer>
+
+
+    <script src="contact.js"></script>
+
+</body>
+
+</html>
